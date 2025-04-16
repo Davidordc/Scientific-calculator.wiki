@@ -17,6 +17,6 @@
 * Limited Error Handling: While basic validation exists, some edge cases (e.g., multiple decimals, invalid expressions) were not handled gracefully
 * Some delays were implementing the advanced functions on the calculator due to its complexity
 
-What We’ll Improve Next Sprint
+### What We’ll Improve Next Sprint
 * Improve our timing in completing the sprint tasks
 * Improve the UX handling
