@@ -11,7 +11,7 @@
 ### * First Sprint User Story Focus: 
 1. US01 - As a user, I want to be able tperform basic arithmetic operations and complete simple calculations
 2. US02 - As a user, I want to see the calculation result right away after pressing equals so that I may double-check my calculations
-3. As a user, I want to clear my calculation so that I can begin a new one
+3. US03 - As a user, I want to clear my calculation so that I can begin a new one
 
 ## Second Sprint: Prototype 2 - Scientific Calculator with Advanced Functions
 * Start Sprint Date: 01/04/2025
