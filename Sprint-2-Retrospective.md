@@ -1,6 +1,6 @@
 ### Sprint Goal:
-US04 -As a user, I want to utilise scientific functions for difficult calculations.
-US05 - As a user, I want to use brackets to control the order of operations.
+* US04 -As a user, I want to utilise scientific functions for difficult calculations.
+* US05 - As a user, I want to use brackets to control the order of operations.
 
 ### Sprint Duration: 10 Days
 ### Sprint Start-End Date: 01/04/2025 - 10/04/2025
